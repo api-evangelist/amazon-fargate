@@ -1,3 +1,4 @@
+aid: amazon-fargate
 name: Amazon Fargate
 description: Amazon Fargate is a serverless compute engine for containers that works with both Amazon ECS and Amazon EKS. Fargate removes the need to provision
   and manage servers, letting you specify and pay for resources per application, and improves security through application isolation by design.
@@ -27,7 +28,7 @@ accessModel:
   - authentication
   - rate-limits
   - security
-  generated: '2026-11-13'
+  generated: '2026-11-20'
   method: derived
 image: https://a0.awsstatic.com/libra-css/images/logos/aws_logo_smile_1200x630.png
 url: https://aws.amazon.com/fargate/
